@@ -15,6 +15,7 @@ public class BoardToTextConverter
 		    case S -> 'S';
 		    case T -> 'T';
 		    case Z -> 'Z';
+		    case OUTSIDE -> '.';
 		});
 	    }
 	    text.append('\n');
